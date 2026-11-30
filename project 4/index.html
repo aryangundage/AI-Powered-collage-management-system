@@ -1,0 +1,440 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RIT | Smart Campus</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body><div class="app"><!-- SIDEBAR -->
+<aside class="sidebar">
+    <div class="brand">
+        <div class="brand-logo">R</div>
+        <div>
+            <h2>RIT<span>.</span></h2>
+            <small>SMART CAMPUS</small>
+        </div>
+    </div>
+
+    <p class="menu-label">MAIN MENU</p>
+
+    <nav class="navigation">
+        <a href="#dashboard" class="nav-link active" data-page="dashboard">
+            <span>▦</span> Dashboard
+        </a>
+        <a href="#timetable" class="nav-link" data-page="timetable">
+            <span>▤</span> Timetable
+        </a>
+        <a href="#attendance" class="nav-link" data-page="attendance">
+            <span>◷</span> Attendance
+        </a>
+        <a href="#courses" class="nav-link" data-page="courses">
+            <span>▣</span> Courses
+        </a>
+        <a href="#announcements" class="nav-link" data-page="announcements">
+            <span>◉</span> Announcements
+        </a>
+    </nav>
+
+    <div class="sidebar-bottom">
+        <div class="help-card">
+            <div class="help-icon">✦</div>
+            <h3>Campus AI</h3>
+            <p>Need help with your college schedule?</p>
+            <button id="openChat">Ask AI Assistant ↗</button>
+        </div>
+
+        <div class="profile">
+            <div class="avatar">AD</div>
+            <div class="profile-info">
+                <strong>Admin User</strong>
+                <small>Campus Administrator</small>
+            </div>
+            <span class="profile-dots">•••</span>
+        </div>
+    </div>
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="main-content">
+
+    <header class="topbar">
+        <div>
+            <button class="mobile-menu" id="mobileMenu">☰</button>
+            <p class="breadcrumb">Pages / <strong id="breadcrumb">Dashboard</strong></p>
+        </div>
+
+        <div class="topbar-right">
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" id="globalSearch" placeholder="Search anything...">
+                <kbd>⌘ K</kbd>
+            </div>
+            <button class="icon-button" id="notificationBtn" aria-label="Notifications">♧</button>
+            <div class="header-avatar">AD</div>
+        </div>
+    </header>
+
+    <!-- DASHBOARD PAGE -->
+    <section class="page active" id="dashboard">
+
+        <div class="welcome-row">
+            <div>
+                <p class="eyebrow">FRIDAY, OCTOBER 16</p>
+                <h1>Good morning, Admin <span class="wave">✦</span></h1>
+                <p class="subtitle">Here's what's happening across your campus today.</p>
+            </div>
+            <button class="primary-button" id="generateBtn">✦ Generate Timetable</button>
+        </div>
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon purple">♙</div>
+                    <span class="trend">↗ +8.2%</span>
+                </div>
+                <p>Total Students</p>
+                <h2>2,450</h2>
+                <small>Compared to last semester</small>
+                <div class="mini-bars">
+                    <i style="height:35%"></i><i style="height:55%"></i>
+                    <i style="height:45%"></i><i style="height:75%"></i>
+                    <i style="height:60%"></i><i style="height:90%"></i>
+                    <i style="height:72%"></i><i style="height:100%"></i>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon blue">▣</div>
+                    <span class="trend">↗ +3.4%</span>
+                </div>
+                <p>Faculty Members</p>
+                <h2>128</h2>
+                <small>Across all departments</small>
+                <div class="mini-bars blue-bars">
+                    <i style="height:45%"></i><i style="height:65%"></i>
+                    <i style="height:50%"></i><i style="height:85%"></i>
+                    <i style="height:60%"></i><i style="height:90%"></i>
+                    <i style="height:75%"></i><i style="height:100%"></i>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon orange">◷</div>
+                    <span class="trend">+2.1%</span>
+                </div>
+                <p>Today's Classes</p>
+                <h2>64</h2>
+                <small>Across all classrooms</small>
+                <div class="mini-bars orange-bars">
+                    <i style="height:50%"></i><i style="height:70%"></i>
+                    <i style="height:40%"></i><i style="height:85%"></i>
+                    <i style="height:65%"></i><i style="height:90%"></i>
+                    <i style="height:75%"></i><i style="height:100%"></i>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon green">✓</div>
+                    <span class="trend">↗ +1.6%</span>
+                </div>
+                <p>Average Attendance</p>
+                <h2>92.8%</h2>
+                <small>Campus-wide attendance</small>
+                <div class="progress-track">
+                    <div class="progress-fill" style="width:92.8%"></div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="content-grid">
+
+            <div class="panel timetable-panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Today's Schedule</h3>
+                        <p>Your campus timetable overview</p>
+                    </div>
+                    <button class="text-button" data-goto="timetable">View all →</button>
+                </div>
+
+                <div class="schedule-list">
+
+                    <div class="schedule-item">
+                        <div class="time">09:00<br><span>10:00</span></div>
+                        <div class="schedule-line purple-line"></div>
+                        <div class="schedule-details">
+                            <strong>Data Structures & Algorithms</strong>
+                            <p>Prof. Sharma · Room 204</p>
+                        </div>
+                        <span class="class-tag purple-tag">IT-A</span>
+                    </div>
+
+                    <div class="schedule-item">
+                        <div class="time">10:00<br><span>11:00</span></div>
+                        <div class="schedule-line blue-line"></div>
+                        <div class="schedule-details">
+                            <strong>Database Management Systems</strong>
+                            <p>Prof. Patil · Lab 02</p>
+                        </div>
+                        <span class="class-tag blue-tag">IT-B</span>
+                    </div>
+
+                    <div class="schedule-item">
+                        <div class="time">11:15<br><span>12:15</span></div>
+                        <div class="schedule-line orange-line"></div>
+                        <div class="schedule-details">
+                            <strong>Operating Systems</strong>
+                            <p>Prof. Deshmukh · Room 105</p>
+                        </div>
+                        <span class="class-tag orange-tag">IT-A</span>
+                    </div>
+
+                    <div class="schedule-item">
+                        <div class="time">13:00<br><span>14:00</span></div>
+                        <div class="schedule-line green-line"></div>
+                        <div class="schedule-details">
+                            <strong>Web Technology Laboratory</strong>
+                            <p>Prof. Kulkarni · Lab 04</p>
+                        </div>
+                        <span class="class-tag green-tag">IT-C</span>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="panel attendance-panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Attendance Overview</h3>
+                        <p>Average by department</p>
+                    </div>
+                    <button class="dots-button">•••</button>
+                </div>
+
+                <div class="attendance-chart">
+                    <div class="donut">
+                        <div class="donut-center">
+                            <strong>92.8%</strong>
+                            <small>Attendance</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="legend">
+                    <div><span class="legend-dot purple-dot"></span>Present <strong>92.8%</strong></div>
+                    <div><span class="legend-dot light-dot"></span>Absent <strong>7.2%</strong></div>
+                </div>
+
+                <button class="secondary-button full-button" data-goto="attendance">
+                    View Attendance Report →
+                </button>
+            </div>
+
+        </div>
+
+        <div class="panel announcements-panel">
+            <div class="panel-heading">
+                <div>
+                    <h3>Campus Announcements</h3>
+                    <p>Latest updates from your institution</p>
+                </div>
+                <button class="text-button" data-goto="announcements">View all →</button>
+            </div>
+
+            <div class="announcement-list" id="announcementList">
+                <div class="announcement">
+                    <div class="announcement-icon purple">▣</div>
+                    <div>
+                        <strong>Internal Assessment Examination</strong>
+                        <p>The examination schedule will be announced by the department.</p>
+                        <small>Academic Office · 2 hours ago</small>
+                    </div>
+                    <span class="status-badge upcoming">Upcoming</span>
+                </div>
+
+                <div class="announcement">
+                    <div class="announcement-icon orange">✦</div>
+                    <div>
+                        <strong>Project Review Meeting</strong>
+                        <p>Third-year students should coordinate with their project guides.</p>
+                        <small>IT Department · Yesterday</small>
+                    </div>
+                    <span class="status-badge important">Important</span>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <span>© 2026 RIT Smart Campus</span>
+            <span>Designed for smarter education ✦</span>
+        </footer>
+
+    </section>
+
+    <!-- TIMETABLE PAGE -->
+    <section class="page" id="timetable">
+        <div class="page-heading">
+            <div>
+                <p class="eyebrow">ACADEMIC MANAGEMENT</p>
+                <h1>Timetable Generator</h1>
+                <p class="subtitle">Create a schedule while avoiding teacher and classroom conflicts.</p>
+            </div>
+        </div>
+
+        <div class="panel form-panel">
+            <h3>Timetable Requirements</h3>
+            <p class="form-description">Add your subjects and let the scheduler assign available slots.</p>
+
+            <form id="timetableForm">
+                <div class="form-grid">
+                    <label>Class / Division
+                        <input id="className" type="text" placeholder="e.g. SY IT-A" required>
+                    </label>
+
+                    <label>Subject
+                        <input id="subjectName" type="text" placeholder="e.g. Java Programming" required>
+                    </label>
+
+                    <label>Faculty Name
+                        <input id="teacherName" type="text" placeholder="e.g. Prof. Sharma" required>
+                    </label>
+
+                    <label>Classroom
+                        <input id="roomName" type="text" placeholder="e.g. Room 204" required>
+                    </label>
+
+                    <label>Sessions per week
+                        <select id="sessions">
+                            <option value="2">2 sessions</option>
+                            <option value="3" selected>3 sessions</option>
+                            <option value="4">4 sessions</option>
+                            <option value="5">5 sessions</option>
+                        </select>
+                    </label>
+
+                    <label>Session duration
+                        <select id="duration">
+                            <option value="1">1 hour</option>
+                            <option value="2">2 hours</option>
+                        </select>
+                    </label>
+                </div>
+
+                <button class="primary-button" type="submit">+ Add Subject</button>
+            </form>
+
+            <div id="subjectList" class="subject-list"></div>
+
+            <button class="primary-button generate-wide" id="buildSchedule">
+                ✦ Generate Automatic Timetable
+            </button>
+
+            <div id="timetableResult" class="result-area"></div>
+        </div>
+    </section>
+
+    <!-- ATTENDANCE PAGE -->
+    <section class="page" id="attendance">
+        <div class="page-heading">
+            <div>
+                <p class="eyebrow">ACADEMIC MANAGEMENT</p>
+                <h1>Attendance Management</h1>
+                <p class="subtitle">View attendance records and manage student attendance.</p>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card"><p>Average Attendance</p><h2>92.8%</h2><small>All departments</small></div>
+            <div class="stat-card"><p>Students Present</p><h2>2,274</h2><small>Sample dashboard data</small></div>
+            <div class="stat-card"><p>Students Absent</p><h2>176</h2><small>Sample dashboard data</small></div>
+        </div>
+
+        <div class="panel">
+            <div class="panel-heading">
+                <div><h3>Department Attendance</h3><p>Example attendance statistics</p></div>
+            </div>
+            <div class="table-wrapper">
+                <table>
+                    <thead><tr><th>Department</th><th>Students</th><th>Attendance</th><th>Status</th></tr></thead>
+                    <tbody>
+                        <tr><td>Information Technology</td><td>620</td><td>94%</td><td><span class="status-badge upcoming">Good</span></td></tr>
+                        <tr><td>Computer Engineering</td><td>680</td><td>91%</td><td><span class="status-badge upcoming">Good</span></td></tr>
+                        <tr><td>Electronics</td><td>590</td><td>89%</td><td><span class="status-badge important">Monitor</span></td></tr>
+                        <tr><td>Mechanical</td><td>560</td><td>93%</td><td><span class="status-badge upcoming">Good</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- COURSES PAGE -->
+    <section class="page" id="courses">
+        <div class="page-heading">
+            <div>
+                <p class="eyebrow">ACADEMIC MANAGEMENT</p>
+                <h1>Courses & Subjects</h1>
+                <p class="subtitle">Explore subjects in the Information Technology department.</p>
+            </div>
+        </div>
+
+        <div class="course-grid">
+            <div class="panel course-card"><div class="stat-icon purple">01</div><h3>Data Structures</h3><p>Algorithms, trees, graphs and complexity.</p><span class="class-tag purple-tag">Core Subject</span></div>
+            <div class="panel course-card"><div class="stat-icon blue">02</div><h3>Database Systems</h3><p>SQL, database design and transactions.</p><span class="class-tag blue-tag">Core Subject</span></div>
+            <div class="panel course-card"><div class="stat-icon orange">03</div><h3>Operating Systems</h3><p>Processes, memory and scheduling.</p><span class="class-tag orange-tag">Core Subject</span></div>
+            <div class="panel course-card"><div class="stat-icon green">04</div><h3>Web Technology</h3><p>Frontend, backend and web application development.</p><span class="class-tag green-tag">Practical</span></div>
+        </div>
+    </section>
+
+    <!-- ANNOUNCEMENTS PAGE -->
+    <section class="page" id="announcements">
+        <div class="page-heading">
+            <div>
+                <p class="eyebrow">CAMPUS UPDATES</p>
+                <h1>Announcements</h1>
+                <p class="subtitle">Stay updated with the latest campus news.</p>
+            </div>
+            <button class="primary-button" id="addAnnouncement">+ Add Announcement</button>
+        </div>
+
+        <div class="panel">
+            <div class="announcement-list" id="allAnnouncements">
+                <div class="announcement">
+                    <div class="announcement-icon purple">▣</div>
+                    <div><strong>Internal Assessment Examination</strong><p>The examination schedule will be announced by the department.</p><small>Academic Office</small></div>
+                    <span class="status-badge upcoming">Upcoming</span>
+                </div>
+                <div class="announcement">
+                    <div class="announcement-icon orange">✦</div>
+                    <div><strong>Project Review Meeting</strong><p>Third-year students should coordinate with their project guides.</p><small>IT Department</small></div>
+                    <span class="status-badge important">Important</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+</div><!-- CHATBOT --><div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+        <div class="chat-avatar">✦</div>
+        <div><strong>Campus Assistant</strong><small>Basic demo assistant</small></div>
+        <button id="closeChat">×</button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+        <div class="bot-message">Hi! 👋 I'm your campus assistant. Ask me about the timetable, attendance, or courses.</div>
+    </div>
+    <form id="chatForm" class="chat-input">
+        <input id="chatInput" placeholder="Ask something..." required>
+        <button type="submit">➤</button>
+    </form>
+</div><div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
